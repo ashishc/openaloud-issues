@@ -25,10 +25,8 @@ body:
     id: version
     attributes:
       label: App version
-      description: Shown in OpenAloud under About. On the web, write "web".
+      description: On Mac, OpenAloud menu → About OpenAloud. On the web, write "web". Not sure? Write "unknown".
       placeholder: "0.2.0"
-    validations:
-      required: true
   - type: textarea
     id: what-happened
     attributes:
