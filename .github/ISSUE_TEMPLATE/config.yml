@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Get help / ask a question
+    url: https://support.openaloud.com
+    about: Questions about using OpenAloud — FAQ and contact details.
+  - name: Private report (email)
+    url: mailto:chaudhari.ashish@live.com?subject=OpenAloud%20private%20report
+    about: For anything you don't want to post publicly.
