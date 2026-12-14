@@ -6,12 +6,50 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report this! Issues are **public** — please don't include personal information.
+        Thanks for reporting! Issues are **public**: check the text below and remove anything private before you submit.
+        Tip: use **⋯ → Report a problem** in the OpenAloud reader. It fills in the text being read and your app details for you.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What went wrong?
+      description: What happened, and what did you expect instead?
+      placeholder: "It skipped the second sentence / mispronounced 'Leicester' / stopped after a page..."
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text being read
+      description: |
+        Paste the sentence or paragraph where it happened, exactly as it appears in the book.
+        If you used Report a problem in the app, it is already filled in, and ▶ marks the sentence that was playing.
+      placeholder: "▶ The sentence that was playing when it went wrong."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: recording
+    attributes:
+      label: Screen recording (with sound)
+      description: |
+        A short video of the problem helps us fix it fastest. Record the screen while it plays, then **drag the video file into this box** (.mp4 or .mov, up to 10 MB).
+        - **Mac:** press ⇧⌘5 → *Record Selected Portion*. To capture the voice, choose *Options → Microphone*, or play it out loud near the mic.
+        - **Windows 11:** Snipping Tool → *Record* (Win+Shift+R), with audio turned on.
+        - **Android:** Quick Settings → *Screen record* → *Record audio: Device audio*.
+        - **iPhone / iPad:** Control Center → *Screen Recording*.
+      placeholder: Drag your recording here
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the book
+        2. Press Play on chapter 3
+        3. ...
   - type: dropdown
     id: platform
     attributes:
       label: Platform
-      description: Where does it happen?
       multiple: true
       options:
         - Mac
@@ -19,44 +57,15 @@ body:
         - Android
         - iPhone / iPad
         - Web (openaloud.com)
-    validations:
-      required: true
-  - type: input
-    id: version
-    attributes:
-      label: App version
-      description: On Mac, OpenAloud menu → About OpenAloud. On the web, write "web". Not sure? Write "unknown".
-      placeholder: "0.2.0"
   - type: textarea
-    id: what-happened
+    id: details
     attributes:
-      label: What happened?
-      description: What went wrong, and what did you expect instead?
-    validations:
-      required: true
+      label: App details
+      description: Filled in by the app. If you're filing by hand, add the app version (Mac → OpenAloud menu → About OpenAloud), your OS, the voice and the file type (PDF, EPUB, scan...).
+      render: text
   - type: textarea
-    id: steps
+    id: logs
     attributes:
-      label: Steps to reproduce
-      description: How can we make it happen again?
-      placeholder: |
-        1. Open a PDF
-        2. Press Play
-        3. ...
-    validations:
-      required: true
-  - type: input
-    id: file-type
-    attributes:
-      label: File type (if relevant)
-      placeholder: "PDF, EPUB, scanned image, web page..."
-  - type: textarea
-    id: screenshots
-    attributes:
-      label: Screenshots or recordings
-      description: Drag images or videos here. Hide anything private first.
-  - type: input
-    id: os
-    attributes:
-      label: OS version
-      placeholder: "macOS 26.1, Windows 11, Android 16..."
+      label: Recent errors (from the app)
+      description: Filled in by the app. Leave it as it is, or empty.
+      render: text
